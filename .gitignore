@@ -1,0 +1,9 @@
+# Never commit keys, secrets or Terraform state
+*.pem
+*_key
+*_key.pub
+.env
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
