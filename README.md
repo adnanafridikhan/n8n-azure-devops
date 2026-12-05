@@ -2,6 +2,10 @@
 
 My hands-on DevOps portfolio, built while self-hosting an n8n Google Meet booking automation on Microsoft Azure.
 
+
+https://github.com/user-attachments/assets/c32f5087-85dd-4b70-a11d-f34c5b8861a7
+
+
 ## What's inside
 
 | Folder | What it shows |
